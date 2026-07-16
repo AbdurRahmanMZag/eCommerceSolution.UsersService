@@ -3,36 +3,56 @@
     "http": {
       "commandName": "Project",
       "launchBrowser": true,
-      "environmentVariables": {
-        "ASPNETCORE_ENVIRONMENT": "Development"
-      },
+        "environmentVariables": {
+            "ASPNETCORE_ENVIRONMENT": "Development",
+            "POSTGRES_PORT": "5433",
+            "POSTGRES_DATABASE": "eCommerceUsers",
+            "POSTGRES_USER": "postgres",
+            "POSTGRES_PASSWORD": "admin",
+            "POSTGRES_HOST": "localhost"
+        },
       "dotnetRunMessages": true,
       "applicationUrl": "http://localhost:5093"
     },
     "https": {
       "commandName": "Project",
       "launchBrowser": true,
-      "environmentVariables": {
-        "ASPNETCORE_ENVIRONMENT": "Development"
-      },
+        "environmentVariables": {
+            "ASPNETCORE_ENVIRONMENT": "Development",
+            "POSTGRES_PORT": "5433",
+            "POSTGRES_DATABASE": "eCommerceUsers",
+            "POSTGRES_USER": "postgres",
+            "POSTGRES_PASSWORD": "admin",
+            "POSTGRES_HOST": "localhost"
+        },
       "dotnetRunMessages": true,
       "applicationUrl": "https://localhost:7232;http://localhost:5093"
     },
     "IIS Express": {
       "commandName": "IISExpress",
       "launchBrowser": true,
-      "environmentVariables": {
-        "ASPNETCORE_ENVIRONMENT": "Development"
-      }
+        "environmentVariables": {
+            "ASPNETCORE_ENVIRONMENT": "Development",
+            "POSTGRES_PORT": "5433",
+            "POSTGRES_DATABASE": "eCommerceUsers",
+            "POSTGRES_USER": "postgres",
+            "POSTGRES_PASSWORD": "admin",
+            "POSTGRES_HOST": "localhost"
+        }
     },
     "Container (Dockerfile)": {
       "commandName": "Docker",
       "launchBrowser": true,
       "launchUrl": "{Scheme}://{ServiceHost}:{ServicePort}",
-      "environmentVariables": {
-        "ASPNETCORE_HTTPS_PORTS": "8081",
-        "ASPNETCORE_HTTP_PORTS": "8080"
-      },
+        "environmentVariables": {
+            "ASPNETCORE_HTTPS_PORTS": "8081",
+            "ASPNETCORE_HTTP_PORTS": "8080",
+            "POSTGRES_PORT": "5433",
+            "POSTGRES_DATABASE": "eCommerceUsers",
+            "POSTGRES_USER": "postgres",
+            "POSTGRES_PASSWORD": "admin",
+            "POSTGRES_HOST": "localhost"
+        },
       "publishAllPorts": true,
       "useSSL": true
     }

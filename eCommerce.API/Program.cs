@@ -16,10 +16,7 @@ builder.Services.AddControllers().AddJsonOptions(options => {
     options.JsonSerializerOptions.Converters.Add(new JsonStringEnumConverter()); 
 });
 
-builder.Services.AddAutoMapper(conf => { 
-    conf.AddProfile<ApplicationUserMappingProfile>();
-    conf.AddProfile<RegisterRequestMappingProfile>();
-});
+builder.Services.AddAutoMapper(cfg => {}, typeof(ApplicationUserMappingProfile).Assembly);
 
 //FluentValidations
 builder.Services.AddFluentValidationAutoValidation();
